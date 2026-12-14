@@ -10,7 +10,7 @@ import os
 
 LIMIT = 200
 LINE = (
-    "I'm at 3% because you filmed a sunset, ignored two chargers, and now need me for directions home. Bold life strategy."
+    "I'm at 3% because you filmed a sunset, ignored two chargers, and now need me for directions home. Bold strategy, truly."
 )
 
 
