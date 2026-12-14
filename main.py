@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """A phone battery at 3% delivers its verdict on its owner.
 
+Revised sign-off: bold strategy, truly.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 200-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 200
+LIMIT = 200  # the competition gate, in characters
 LINE = (
     "I'm at 3% because you filmed a sunset, ignored two chargers, and now need me for directions home. Bold strategy, truly."
 )
